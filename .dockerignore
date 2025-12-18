@@ -1,0 +1,17 @@
+logs/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+*.egg
+*.egg-info
+dist/
+build/
+.git/
+.gitignore
+README.md
+.env
+docker-compose.yml
+Dockerfile
